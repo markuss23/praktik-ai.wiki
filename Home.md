@@ -1,9 +1,9 @@
-# 🧩 HLAVNÍ FUNKCIONALITY SYSTÉMU – CORE LEARNING
+# HLAVNÍ FUNKCIONALITY SYSTÉMU – CORE LEARNING
 
 ## Příklad kurzu 
 ----
 
-# 🍰 Kurz: Jak upéct bábovku
+# Kurz: Jak upéct bábovku
 
 ## Modul 1: Příprava a suroviny  
 - **Learn:** Základní suroviny a jejich role  
@@ -25,12 +25,12 @@
 - **Practice:** Návrh servírování  
 - **Assessment:** Krátká reflexe (co se povedlo, co zlepšit)
 
-🎓 **Výstup:**  
+**Výstup:**  
 Badge „Master of Bábovka“ + certifikát + uložení do portfolia
 
 
 
-## 🧭 1. Struktura kurzu a navigace
+## 1. Struktura kurzu a navigace
 
 Každý kurz má vlastní **popis**, který určuje:
 - téma a cíl kurzu,  
@@ -57,7 +57,7 @@ Pro lepší představu [roadmap.sh](https://roadmap.sh/frontend)
 
 ---
 
-## 🤖 2. AI Tutor (Mentor)
+## 2. AI Tutor (Mentor)
 Modul určený pro **aktivní podporu učení**:
 
 - Odpovídá na dotazy studenta v reálném čase  
@@ -74,7 +74,7 @@ To je předmětem testování.
 
 ---
 
-## 📊 3. AI Evaluator (Hodnotitel)
+## 3. AI Evaluator (Hodnotitel)
 Oddělená role AI určená pro **automatické hodnocení výstupů studenta**.
 
 - Hodnocení podle **rubrik** (vážená kritéria s procenty)  
@@ -86,7 +86,7 @@ Oddělená role AI určená pro **automatické hodnocení výstupů studenta**.
 
 ---
 
-## 🧠 4. Concept Check (Mini self-check)
+## 4. Concept Check (Mini self-check)
 Aktivní ověření pochopení po každé teoretické části.
 
 - Shrnutí vlastními slovy nebo 1–3 otázky  
@@ -96,7 +96,7 @@ Aktivní ověření pochopení po každé teoretické části.
 
 ---
 
-## 🛠️ 5. Practice (Procvičení s nápovědou)
+## 5. Practice (Procvičení s nápovědou)
 Student řeší praktické úkoly s možností získat nápovědu od AI Tutora.
 
 - Evidují se pokusy, poskytnuté hinty a stav dokončení  
@@ -105,7 +105,7 @@ Student řeší praktické úkoly s možností získat nápovědu od AI Tutora.
 
 ---
 
-## ✍️ 6. Assessment (Hodnocení výkonu)
+## 6. Assessment (Hodnocení výkonu)
 Ověření znalostí formou kvízu nebo mini-projektu.
 
 - Zadání s jasnými **rubrikami** (váhy + kritická kritéria)  
@@ -116,7 +116,7 @@ Ověření znalostí formou kvízu nebo mini-projektu.
 
 ---
 
-## 📈 7. Mastery Learning a opakování
+## 7. Mastery Learning a opakování
 Každá hodnoticí aktivita má jasné podmínky úspěchu.
 
 - Splnění: **≥ 70 % celkem + ≥ 50 % kritická kritéria**  
@@ -128,7 +128,7 @@ Každá hodnoticí aktivita má jasné podmínky úspěchu.
 
 ---
 
-## 💭 8. Reflexe
+## 8. Reflexe
 Každý modul končí reflexí validovanou AI.
 
 - Povinné otázky (3)  
@@ -140,7 +140,7 @@ Každý modul končí reflexí validovanou AI.
 
 ---
 
-## 🏆 9. Výstupy a odměny
+## 9. Výstupy a odměny
 Po úspěšném splnění modulu systém automaticky:
 
 - Udělí **Badge** (ocenění dovednosti)  
@@ -152,7 +152,7 @@ Tabulky: `badge`, `certificate`, `portfolio_entry`
 
 ---
 
-## 🆘 10. Systém podpory
+## 10. Systém podpory
 Integrovaný **ticket systém** rozpoznává typ problému a směruje ho správné osobě.
 
 - **Mentor** – obsah, hodnocení, odvolání  
@@ -161,7 +161,7 @@ Integrovaný **ticket systém** rozpoznává typ problému a směruje ho správn
 
 ---
 
-## ✅ Shrnutí hlavních principů
+## Shrnutí hlavních principů
 - **3 typy aktivit:** Learn • Practice • Assessment  
 - **Oddělené AI role:** Tutor (učí) × Evaluator (hodnotí)  
 - **Mastery Learning:** 70 % celkem + 50 % kritická kritéria  
