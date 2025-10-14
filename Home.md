@@ -53,7 +53,7 @@ Systém sleduje postup studenta:
 
 Celá struktura funguje jako **hierarchický strom**:
 
-
+Pro lepší představu [roadmap.sh](https://roadmap.sh/frontend)
 
 ---
 
@@ -67,6 +67,10 @@ Modul určený pro **aktivní podporu učení**:
 - Pokud student nerozumí, nabídne alternativní vysvětlení nebo odkáže na mentora  
 
 Databázově se všechny interakce ukládají do logů (`ai_tutor_chat`, `ai_hint`).
+
+
+Je otázkou, jak zpracovat jestli má mít přehled o všech kruzech nebo specializovaný na jeden.
+To je předmětem testování.
 
 ---
 
@@ -112,19 +116,7 @@ Ověření znalostí formou kvízu nebo mini-projektu.
 
 ---
 
-## 💬 7. Peer Feedback (Párový režim)
-Volitelná spolupráce studentů formou párového režimu.
-
-- Každý student poskytuje zpětnou vazbu partnerovi  
-- Peer feedback **neblokuje** postup, ale je podmínkou pro získání „Badge“  
-- Po 48 hodinách bez odpovědi:
-  - Možnost převzetí AI  
-  - Nebo přepnutí na solo režim  
-- Data: `peer_pair`, `peer_feedback`
-
----
-
-## 📈 8. Mastery Learning a opakování
+## 📈 7. Mastery Learning a opakování
 Každá hodnoticí aktivita má jasné podmínky úspěchu.
 
 - Splnění: **≥ 70 % celkem + ≥ 50 % kritická kritéria**  
@@ -136,7 +128,7 @@ Každá hodnoticí aktivita má jasné podmínky úspěchu.
 
 ---
 
-## 💭 9. Reflexe
+## 💭 8. Reflexe
 Každý modul končí reflexí validovanou AI.
 
 - Povinné otázky (3)  
@@ -148,7 +140,7 @@ Každý modul končí reflexí validovanou AI.
 
 ---
 
-## 🏆 10. Výstupy a odměny
+## 🏆 9. Výstupy a odměny
 Po úspěšném splnění modulu systém automaticky:
 
 - Udělí **Badge** (ocenění dovednosti)  
@@ -160,41 +152,12 @@ Tabulky: `badge`, `certificate`, `portfolio_entry`
 
 ---
 
-## 🆘 11. Systém podpory
+## 🆘 10. Systém podpory
 Integrovaný **ticket systém** rozpoznává typ problému a směruje ho správné osobě.
 
 - **Mentor** – obsah, hodnocení, odvolání  
 - **Správce platformy** – technické problémy  
-- **AI triáž** automaticky určí prioritu a směr  
-- SLA: reakce do 24–48 hodin  
 - Evidence: `support_ticket`
-
----
-
-## 📚 12. Správa dat a sledování pokroku
-Systém průběžně sleduje a ukládá:
-
-- Pokusy (`attempts`)  
-- Hodnocení (`evaluation`, `evaluation_criterion`)  
-- Kvízy a odpovědi (`quiz_response`)  
-- Reflexe (`reflection`)  
-- Peer feedback (`peer_feedback`)  
-- AI interakce (`ai_tutor_chat`, `ai_hint`, `ai_evaluator_log`)
-
-Díky tomu lze generovat:
-- statistiky pokroku,  
-- přehled úspěšnosti,  
-- personalizovaná doporučení.
-
----
-
-## 🧾 13. Validace, reporting a export
-- Pohledy sledují plnění modulu a pravidla Mastery Learning  
-- Výsledky lze exportovat (JSON, PDF, API)  
-- Dashboardy pro mentory a administrátory:
-  - Úspěšnost studentů  
-  - Počet pokusů  
-  - Výkon AI a vytížení podpory  
 
 ---
 
