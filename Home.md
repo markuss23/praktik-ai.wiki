@@ -69,8 +69,8 @@ Modul určený pro **aktivní podporu učení**:
 Databázově se všechny interakce ukládají do logů (`ai_tutor_chat`, `ai_hint`).
 
 
-Je otázkou, jak zpracovat jestli má mít přehled o všech kruzech nebo specializovaný na jeden.
-To je předmětem testování.
+**Je otázkou, jak zpracovat jestli má mít přehled o všech kruzech nebo specializovaný na jeden.**
+**To je předmětem testování.**
 
 ---
 
@@ -84,10 +84,12 @@ Oddělená role AI určená pro **automatické hodnocení výstupů studenta**.
 - Umožňuje až **3 pokusy** + možnost odvolání k mentorovi  
 - Ukládá detaily hodnocení do tabulek `evaluation` a `evaluation_criterion`
 
+Námět na diskuzi, jakým způsobem se to bude realizovat. bude ke každému kurzu pro jednotlivé moduly nějaké kritéria... 
+
 ---
 
 ## 4. Concept Check (Mini self-check)
-Aktivní ověření pochopení po každé teoretické části.
+Aktivní ověření pochopení po každé teoretické části (modul).
 
 - Shrnutí vlastními slovy nebo 1–3 otázky  
 - AI Tutor okamžitě vyhodnotí pochopení  
@@ -98,6 +100,7 @@ Aktivní ověření pochopení po každé teoretické části.
 
 ## 5. Practice (Procvičení s nápovědou)
 Student řeší praktické úkoly s možností získat nápovědu od AI Tutora.
+**Toto by mohlo být před testem pro ukončení kurzu?**
 
 - Evidují se pokusy, poskytnuté hinty a stav dokončení  
 - Umožňuje iterativní učení a samostatnou opravu chyb  
@@ -106,7 +109,7 @@ Student řeší praktické úkoly s možností získat nápovědu od AI Tutora.
 ---
 
 ## 6. Assessment (Hodnocení výkonu)
-Ověření znalostí formou kvízu nebo mini-projektu.
+Ověření znalostí formou kvízu nebo mini-projektu. Zavísí to na to daném kurzu a jeho nastavení ukončení. 
 
 - Zadání s jasnými **rubrikami** (váhy + kritická kritéria)  
 - Automatické vyhodnocení AI Evaluatorem  
@@ -165,7 +168,6 @@ Integrovaný **ticket systém** rozpoznává typ problému a směruje ho správn
 - **3 typy aktivit:** Learn • Practice • Assessment  
 - **Oddělené AI role:** Tutor (učí) × Evaluator (hodnotí)  
 - **Mastery Learning:** 70 % celkem + 50 % kritická kritéria  
-- **Peer feedback:** neblokuje, ale přidává hodnotu  
 - **3 pokusy + podpora mentora**  
 - **Validace reflexí a kontrola smyslu odpovědí**  
 - **Automatické badge, certifikáty a portfolio**  
