@@ -3,6 +3,10 @@
 ## Příklad kurzu 
 ----
 
+Nad tímto kurzem bude `sedět` AI mentor, tento mentor bude doprovázet studenta, komplet kurzem. bude mu radit, pomáhám a zodpovídat otázky k tématu.
+
+Další ai Evaluator. tento AI bude hodnotit výstupy v kurzech podle nastavených metrik a pak bude hodnotit závěrečnou práci.
+
 # Kurz: Jak upéct bábovku
 
 ## Modul 1: Příprava a suroviny  
