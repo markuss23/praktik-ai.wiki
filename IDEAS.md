@@ -1,4 +1,4 @@
 Pro napsaní bp použít:
 
-- Component Diagram ... definuje architekturu kodu 
-- Deployment Diagram ... definuje nasazení aplikace
+- Component Diagram ... definuje architekturu kodu
+- Deployment Diagram ... definuje nasazení aplikace ... ai špatně generuje šipky. jsou většinou naopak (musím si na to dát pozor a zkontrolovat to)
