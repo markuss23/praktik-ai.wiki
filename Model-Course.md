@@ -22,7 +22,7 @@ Model definuje GIN index s trigramovým operátorem nad polem `title`:
 
 | Atribut   | Typ              | Popis |
 |-----------|-------------------|--------|
-| `modules` | `list[Module]`    | Jedna-to-mnoho vztah na `Module`. Používá `cascade="all, delete-orphan"` a moduly se automaticky řadí podle atributu `Module.order`. |
+| `modules` | `list[Module]`    | one-to-many vztah na `Module`. Používá `cascade="all, delete-orphan"` a moduly se automaticky řadí podle atributu `Module.order`. |
 
 ### Chování a vlastnosti
 
