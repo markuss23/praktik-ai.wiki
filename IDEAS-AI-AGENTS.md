@@ -10,7 +10,7 @@
 
 ---
 
-# LangGraph — popis a použití (stručně)
+# LangGraph — popis a použití
 **Co to je:**  
 Stavový orchestrátor nad LLM, který řídí kroky, stavy, podmínky a přechody.
 
@@ -25,7 +25,7 @@ LangGraph řeší *proces*, *pravidla* a *stav*. Je to mozek workflow.
 
 ---
 
-# LangChain — popis a použití (stručně)
+# LangChain — popis a použití
 **Co to je:**  
 Toolbox pro práci s LLM: RAG, nástroje, textová extrakce, integrace.
 
