@@ -1,7 +1,5 @@
 # Přehled technologií
 
-# Přehled technologií
-
 | Technologie  | Na co se používá | Co řeší | Co neřeší | Příklady použití |
 |--------------|-------------------|---------|-----------|-------------------|
 | **LangGraph** | Orchestrace a stav | Řízení toku, podmínky, pokusy, stavové procesy | RAG, nástroje, datové integrace | Tok kurzu; řízení Learn → Practice → Assessment; mastery; režimy tutora; evaluace |
