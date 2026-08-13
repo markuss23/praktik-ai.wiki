@@ -1,3 +1,14 @@
+## v0.7.1
+
+### Novinky
+
+### Úpravy
+
+### Opravy
+
+- Stahování souborů ve veřejné db
+- Veřejný výpis ve veřejné db 
+
 ## v0.7.0
 
 ### Novinky
