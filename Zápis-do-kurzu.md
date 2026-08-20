@@ -89,8 +89,3 @@ Streak a další statistiky (aktuální/nejdelší série, aktivní dny, nejčas
   konstanta, ne odvozená z reálných dat.
 
 ---
-
-## Odkazy
-
-Co se děje po zápisu viz [Průchod kurzem](Prubeh-kurzem). Kontrola zápisu při vstupu do modulu
-(`check_enrollment`, včetně `bypass_for_owner`) je v `backend/api/src/common/utils.py`.
