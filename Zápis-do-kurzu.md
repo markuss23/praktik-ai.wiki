@@ -32,7 +32,7 @@ kódu.
 
 ```mermaid
 flowchart TD
-    Start([Student klikne "Zapsat se"]) --> Create["POST /enrollments"]
+    Start([Student klikne tlačítko Zapsat se]) --> Create["POST /enrollments"]
     Create --> Active["Aktivní zápis\nis_active=true, left_at=null"]
     Active --> Progress["Průchod moduly\n(viz Průchod kurzem)"]
     Progress -->|"všechny moduly passed"| Completed[completed_at nastaveno]
